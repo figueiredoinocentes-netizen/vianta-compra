@@ -11,7 +11,7 @@ import {
   type CarouselApi,
 } from "@/components/ui/carousel";
 import type { Vehicle } from "@/data/vehicles";
-import { fetchVehicles } from "@/lib/sheet-vehicles";
+import { fetchVehicles } from "@/lib/stock-vehicles";
 import InlineForm from "@/components/vianta/InlineForm";
 import TopStrip from "@/components/vianta/TopStrip";
 import Footer from "@/components/vianta/Footer";

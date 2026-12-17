@@ -37,7 +37,7 @@ export interface Vehicle {
 
 /**
  * Fallback estático — usado apenas como referência ou se a sheet falhar.
- * Os dados em produção vêm de Google Sheets via src/lib/sheet-vehicles.ts
+ * Os dados em produção vêm do Stock de Venda do dashboard via src/lib/stock-vehicles.ts
  */
 export const fallbackVehicles: Vehicle[] = [
   {

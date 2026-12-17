@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Fuel, Vehicle } from "@/data/vehicles";
-import { fetchVehicles } from "@/lib/sheet-vehicles";
+import { fetchVehicles } from "@/lib/stock-vehicles";
 import { Slider } from "@/components/ui/slider";
 import VehicleCard from "./VehicleCard";
 
